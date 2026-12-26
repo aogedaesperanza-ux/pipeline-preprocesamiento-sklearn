@@ -1,0 +1,8 @@
+# Modelos serializados generados en ejecución
+*.joblib
+*.pkl
+
+# Datasets crudos y caché
+*.csv
+__pycache__/
+.ipynb_checkpoints/
